@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Calculator</title>
+</head>
+<body>
+    
+    <div class="main" id="app">
+        <div class="app-container">
+            <div class="calc">
+                <div class="finish">
+                    <span class="finish-number">{{ result || '0' }}</span>
+                </div>
+                <div class="btns" @click="handleInput">
+                    <button class="symbol clear">C</button>
+                    <button class="symbol" style="font-size: 18px;">DEL</button> 
+                    <button class="symbol" style="grid-column: span 2; font-size: 48px;">=</button> 
+                    <button class="number">7</button>
+                    <button class="number">8</button>
+                    <button class="number">9</button>
+                    <button class="symbol" style="font-size: 48px;">÷</button>
+                    <button class="number">4</button>
+                    <button class="number">5</button>
+                    <button class="number">6</button>
+                    <button class="symbol">X</button>
+                    <button class="number">1</button>
+                    <button class="number">2</button>
+                    <button class="number">3</button>
+                    <button class="symbol" style="font-size: 48px;">-</button>
+                    <button class="number" style="grid-column: span 2;">0</button>
+                    <button class="number">.</button>
+                    <button class="symbol" style="font-size: 48px;">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/vue.global.prod.js"></script>
+    <script src="js/vue-project.js"></script>
+
+</body>
+</html>
